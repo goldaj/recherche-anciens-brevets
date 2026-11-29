@@ -1,26 +1,28 @@
-name: Recherche - verification minimale
+name: Recherche - verification et reproductibilite
 on:
   push:
   pull_request:
+permissions:
+  contents: read
 jobs:
   tests:
     runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ['3.10', '3.12']
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: '3.12'
-      - name: Tester le modele et les hypotheses
+          python-version: ${{ matrix.python-version }}
+      - name: Tests unitaires
         run: python -m unittest discover -s tests -v
-      - name: Reproduire le CSV
-        run: python etudes/flettner/rotor_model.py --out /tmp/sensibilite_rotor.csv
+      - name: Vérifier les résultats versionnés
+        run: python tools/check_results.py
       - name: Contrôler les références et l'index
         run: python tools/check_repository.py
-      - name: Exercices supplémentaires de validation numérique
+      - name: Vérifier les interfaces CLI
         run: |
-          python etudes/eau_atmospherique/gravity_budget.py --head-m 200 --liters-per-day 10 --efficiency 0.6 --fan-w 1.0
-          python etudes/dessalement_vagues/ro_pressure_budget.py --pressure-psi 800 --recovery 0.4 --pump-efficiency 0.85
-      - name: Reproduire les calculs hybrides
-        run: python -m etudes.combinaisons.hybrid_budgets --out /tmp/assemblages_scenarios.csv
-      - name: Reproduire les frontieres des assemblages
-        run: python -m etudes.combinaisons.frontier --out /tmp/frontieres_assemblages.csv
+          python -m etudes.eau_atmospherique.gravity_budget --head-m 200 --liters-per-day 10 --efficiency 0.6 --fan-w 1.0
+          python -m etudes.dessalement_vagues.ro_pressure_budget --pressure-psi 800 --recovery 0.4 --pump-efficiency 0.85
+          python -m etudes.flettner.rotor_model --lift 0 --out /tmp/rotor_zero.csv

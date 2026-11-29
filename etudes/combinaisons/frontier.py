@@ -8,19 +8,14 @@ import argparse
 import csv
 import math
 from pathlib import Path
-from etudes.combinaisons.hybrid_budgets import gas_accumulator, gravity_wh_day, cascade
+from etudes.combinaisons.hybrid_budgets import gas_accumulator, cascade
+from etudes.eau_atmospherique.gravity_budget import needed_liters_per_day
 
 def necessary_water_l_day(head_m, efficiency, fan_w, hours=24):
     """Strict minimum for hypothetical electrical load, no additional losses."""
-    if not all(math.isfinite(x) for x in (head_m, efficiency, fan_w, hours)):
-        raise ValueError("non-finite")
-    if head_m < 0 or not 0 <= efficiency <= 1 or fan_w < 0 or not 0 <= hours <= 24:
-        raise ValueError("invalid parameters")
-    if fan_w == 0 or hours == 0:
-        return 0.
-    if head_m == 0 or efficiency == 0:
-        return math.inf
-    return fan_w*hours/gravity_wh_day(1,head_m,efficiency)
+    result = needed_liters_per_day(fan_w, hours, head_m, efficiency)
+    # L'API frontier conserve son marqueur historique d'impossibilité.
+    return math.inf if result is None else result
 
 def necessary_hot_c(reject_c, fraction_carnot, q_input_wh, aux_wh):
     """Min hot-side T for non-negative electricity, with fixed source heat input."""

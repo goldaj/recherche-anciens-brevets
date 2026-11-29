@@ -8,18 +8,13 @@ import argparse
 import csv
 import math
 from pathlib import Path
+from etudes.eau_atmospherique.gravity_budget import recovered_wh_per_day
 
-GRAVITY = 9.81
 ABS_ZERO_OFFSET = 273.15
 
 def gravity_wh_day(liters_day, height_m, efficiency):
-    vals = (liters_day, height_m, efficiency)
-    if not all(math.isfinite(v) for v in vals):
-        raise ValueError("Non-finite value")
-    if liters_day < 0 or height_m < 0 or not 0 <= efficiency <= 1:
-        raise ValueError("Invalid volume, height or efficiency")
-    # One liter of water weighs approximately 1 kg.
-    return liters_day * GRAVITY * height_m * efficiency / 3600.0
+    """Compatibilité de l'interface historique ; une seule équation canonique."""
+    return recovered_wh_per_day(liters_day, height_m, efficiency)
 
 def gas_accumulator(p0_bar_abs, p_low_bar_abs, p_high_bar_abs, volume0_l, n=1.4):
     vals = (p0_bar_abs, p_low_bar_abs, p_high_bar_abs, volume0_l, n)

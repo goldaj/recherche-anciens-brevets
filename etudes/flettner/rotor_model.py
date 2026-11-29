@@ -30,6 +30,8 @@ class Parameters:
     baseline_shaft_kw: float = 2500.0
 
     def __post_init__(self):
+        if not all(math.isfinite(value) for value in vars(self).values()):
+            raise ValueError("Tous les paramètres doivent être finis")
         positive = ("air_density_kg_m3", "height_m", "diameter_m", "ship_speed_m_s",
                     "baseline_shaft_kw")
         for key in positive:
@@ -47,7 +49,7 @@ def estimate(wind_m_s: float, wind_to_deg: float, p: Parameters = Parameters()) 
     """Bilan rotor EN MARCHE, à vent apparent constant et coefficients imposés."""
     if wind_m_s < 0 or not math.isfinite(wind_m_s) or not math.isfinite(wind_to_deg):
         raise ValueError("Vent et angle doivent être finis; vitesse >= 0")
-    theta = math.radians(wind_to_deg)
+    theta = math.radians(wind_to_deg % 360)
     q = 0.5 * p.air_density_kg_m3 * wind_m_s ** 2
     area = p.height_m * p.diameter_m
     axial_coefficient = p.lift_coefficient * abs(math.sin(theta)) + p.drag_coefficient * math.cos(theta)
@@ -70,9 +72,11 @@ def estimate(wind_m_s: float, wind_to_deg: float, p: Parameters = Parameters()) 
 
 def break_even_wind_m_s(wind_to_deg: float, p: Parameters = Parameters()) -> float | None:
     """Seuil théorique à consommation électrique constante; None si pas de poussée utile."""
-    theta = math.radians(wind_to_deg)
+    if not math.isfinite(wind_to_deg):
+        raise ValueError("L'angle doit être fini")
+    theta = math.radians(wind_to_deg % 360)
     coefficient = p.lift_coefficient * abs(math.sin(theta)) + p.drag_coefficient * math.cos(theta)
-    if coefficient <= 0:
+    if coefficient <= 0 or (p.lift_coefficient == 0 and wind_to_deg % 180 == 90):
         return None
     if p.rotor_electric_kw == 0:
         return 0.0
@@ -105,7 +109,8 @@ def main() -> None:
     for w, a in ((5, 90), (10, 90), (15, 90), (10, 180)):
         r = estimate(w, a, p)
         print(f"vent={w:>2} m/s, direction={a:>3}°, gain carburant théorique={r['net_saving_percent']:>6.2f}%")
-    print(f"Seuil théorique à 90°: {break_even_wind_m_s(90, p):.2f} m/s")
+    threshold = break_even_wind_m_s(90, p)
+    print("Seuil théorique à 90°: " + (f"{threshold:.2f} m/s" if threshold is not None else "aucune poussée utile"))
 
 
 if __name__ == "__main__":
