@@ -1,4 +1,4 @@
-# Protocole de recherche v0.2 (2026-11-29 ; v0.1 du 2026-11-01 conservée dans Git)
+# Protocole de recherche v0.3 (2026-11-29 ; versions précédentes conservées dans Git)
 
 ## Question
 **H0 :** malgré l'évolution des matériaux, capteurs, commande et marchés, l'invention historique ne surpasse pas la meilleure solution contemporaine sur un cas d'usage défini.
@@ -35,7 +35,7 @@ Les scores ne constituent pas des résultats scientifiques ; documenter les argu
 État au 29 novembre 2026 : 30 documents E1/E2, aucun E3–E5. Les simulations illustratives ne suffisent pas à E3. Le schéma actuel refuse une promotion E3+ tant que des registres de données, protocoles et résultats probants dédiés n'ont pas été ajoutés.
 
 ## Échantillonnage et biais
-Éviter biais de survivants (ne regarder que brevets devenus célèbres) et biais de succès (sélectionner le seul scénario qui marche). Objectif de 30 documents atteint ; diversifier encore par strates de secteurs, décennies et statut de marché, dont témoins négatifs. Les classes CPC/IPC et familles restent à documenter : ne pas confondre documents et inventions indépendantes. Garder une liste de requêtes rejetées et pourquoi. Préenregistrer pour chaque candidat les seuils de décision avant collecte de données quantitatives.
+Éviter biais de survivants (ne regarder que brevets devenus célèbres) et biais de succès (sélectionner le seul scénario qui marche). Diversifier en permanence par strates de secteurs, décennies et statut de marché, dont témoins négatifs. Les 30 documents recensés au 29 novembre 2026 sont un état historique, non un objectif. Les classes CPC/IPC et familles restent à documenter : ne pas confondre documents et inventions indépendantes. Garder une liste de requêtes rejetées et pourquoi. Préenregistrer pour chaque candidat les seuils de décision avant collecte de données quantitatives.
 
 ## Liberté d'exploitation
 En France, le brevet dure en principe 20 ans au maximum sous réserve des règles applicables ; les droits sont territoriaux et des titres ultérieurs/complémentaires peuvent exister. Pour une application réelle : rechercher familles, titres d'amélioration, brevets proches, normes et marques ; consulter INPI/registre national, EPO, conseils compétents. **Ce laboratoire ne produit pas d'avis juridique.**
@@ -48,3 +48,8 @@ Références de méthode : [INPI](https://www.inpi.fr/realiser-demarches/proprie
 - [Qualification](../data/qualification.csv) : comparateur à service égal, métriques, critère d'arrêt et preuve suivante ; motif de déclin non documenté = inconnu. Les rangs anciens sont historiques.
 - Revue contradictoire : hypothèse adverse, périmètre et unités communs, incertitude, coût total et risques. Documenter et archiver les résultats négatifs sans effacer l'historique.
 - Aucun essai matériel, prototype ou achat pour une expérience avant sélection d'une piste convaincante, plan d'essai, revue de sécurité et accord explicite. Les études sur données publiées, calculs et tests logiciels restent autorisés.
+
+## Périmètre ouvert et poursuite de la recherche
+La recherche est ouverte, itérative et sans plafond numérique : aucun nombre de brevets, familles, candidats ou assemblages n'est un objectif de complétude, un quota ou un critère d'arrêt du programme. Poursuivre la découverte dans tous les domaines civils pertinents jusqu'à identifier des pistes réellement intéressantes, puis continuer à enrichir et à réexaminer le corpus lors des sessions suivantes. Le volume est un indicateur descriptif, non un indicateur de succès. La pertinence, la nouveauté d'opportunité, la qualité des preuves et l'avantage potentiel face aux alternatives modernes déterminent les priorités.
+
+Organiser la recherche en cycles : découverte et recherche de synonymes/citations/classes, tri et déduplication, qualification contradictoire, comparaison avec l'état de l'art, puis nouvelle découverte. Aucun cycle n'a un quota imposé. La sélection des candidats à approfondir dépend de leur potentiel démontrable et des preuves accessibles, non du nombre de documents déjà recensés. Les critères d'arrêt du point 5 s'appliquent à une hypothèse, un scénario ou un candidat, jamais au programme dans son ensemble. Une fin de session doit consigner les sources examinées, les pistes rejetées ou ouvertes et les prochaines requêtes à reprendre.

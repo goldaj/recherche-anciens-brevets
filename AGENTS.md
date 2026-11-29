@@ -32,3 +32,10 @@ Consulter `docs/CR_2026-11-01_REVUE_05_FRONTIERES.md` et `docs/PROTOCOLE_C01_AWH
 
 ## Décision 2026-11-29
 Le corpus contient 30 publications et 10 assemblages, sans candidat validé pour prototype. Consulter le CR06/07 et les registres avant les anciens rapports. Mettre à jour ces registres à chaque preuve ; distinguer notice, résumé, texte intégral et extraction de chiffres. Le schéma actuel n'autorise aucun E3+ sans ajout explicite d'une chaîne de preuve adaptée. Le responsable a différé tous les essais matériels jusqu'à sélection d'une piste convaincante ; pas de fabrication, de pilote ou d'achat expérimental. Poursuivre les recherches documentaires, données publiées et tests logiciels, non les expériences réelles.
+
+## Règle permanente prioritaire : recherche ouverte (décision du 29 novembre 2026)
+La recherche est ouverte, itérative et sans plafond numérique : aucun nombre de brevets, familles, candidats ou assemblages n'est un objectif de complétude, un quota ou un critère d'arrêt du programme. Poursuivre la découverte dans tous les domaines civils pertinents jusqu'à identifier des pistes réellement intéressantes, puis continuer à enrichir et à réexaminer le corpus lors des sessions suivantes. Le volume est un indicateur descriptif, non un indicateur de succès. La pertinence, la nouveauté d'opportunité, la qualité des preuves et l'avantage potentiel face aux alternatives modernes déterminent les priorités.
+- À chaque reprise de recherche, poursuivre aussi la découverte de nouveaux documents, familles, domaines et combinaisons potentiellement utiles ; ne pas se limiter aux candidats déjà classés.
+- Enrichir les registres au fil de l'eau, dédupliquer et justifier chaque entrée ; conserver les hypothèses réfutées et les recherches négatives.
+- Les limites de temps ou de ressources d'une session sont des points de reprise documentés, pas une clôture scientifique. Aucun processus permanent en arrière-plan n'est implicite.
+- La règle de report des essais physiques reste en vigueur. Cette décision annule tout ancien objectif numérique de taille du corpus.

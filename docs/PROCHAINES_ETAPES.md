@@ -1,6 +1,14 @@
 # Backlog scientifique — état au 29 novembre 2026
 
-Les CR01–07 et Git conservent les étapes historiques. Les [registres](../data/qualification.csv) sont la référence des 40 fiches ; ce backlog priorise les travaux ouverts. Les six issues GitHub détaillent les livrables. Aucun essai physique n'est autorisé pendant l'assainissement.
+Les CR01–07 et Git conservent les étapes historiques. Les [registres](../data/qualification.csv) sont la référence des fiches de qualification ; ce backlog priorise les travaux ouverts. Les six issues GitHub détaillent les livrables. Aucun essai physique n'est autorisé pendant l'assainissement.
+
+## Chantier permanent — découverte sans limite
+
+- [ ] Poursuivre la recherche de nouveaux brevets, inventions historiques et assemblages dans tous les secteurs civils pertinents ; enrichir le corpus sans limite de nombre.
+- [ ] Alterner découverte, tri, qualification, comparaison aux solutions modernes et réexamen des pistes ; documenter les preuves et les résultats négatifs à chaque cycle.
+- [ ] Approfondir les pistes réellement intéressantes, sans imposer de quota ou limiter la recherche aux candidats actuels.
+
+Ce chantier reste ouvert : les effectifs du catalogue sont des constats datés et jamais des critères d'achèvement. Une hypothèse réfutée peut être abandonnée sans arrêter le programme.
 
 ## Terminé : assainissement (CR06/07)
 - [x] Corpus de 30 publications identifiées (21 + 9), 10 assemblages, qualification des 40 cibles.
@@ -11,7 +19,7 @@ Les CR01–07 et Git conservent les étapes historiques. Les [registres](../data
 
 ## P1 — Qualification sur papier
 - [ ] P25, P29, P30 : choisir une niche civile définie, un comparateur moderne réel et des unités à service égal ; lire les textes accessibles et relever les données indépendantes avec leurs limites. Aucun finaliste ni gain présumé.
-- [ ] Issue [#4](https://github.com/goldaj/recherche-anciens-brevets/issues/4) : compléter CPC/IPC, familles et revendications, causes de déclin (ou absence de preuve), citations postérieures, et reclasser sur preuves ; objectif numérique de 30 atteint, qualification encore ouverte.
+- [ ] Issue [#4](https://github.com/goldaj/recherche-anciens-brevets/issues/4) : compléter CPC/IPC, familles et revendications, causes de déclin (ou absence de preuve), citations postérieures, et reclasser sur preuves ; enrichissement et qualification sans objectif numérique, chantier permanent.
 - [ ] Rechercher les sources manquantes des CR historiques, notamment les chiffres dont le périmètre, la page ou les unités ne sont pas confirmés ; ne pas réutiliser ces chiffres comme mesures établies.
 - [ ] Prioriser après revue contradictoire : avantage minimal à justifier, coût total, contraintes et preuves manquantes. Archiver les scénarios négatifs sans effacer leurs données.
 

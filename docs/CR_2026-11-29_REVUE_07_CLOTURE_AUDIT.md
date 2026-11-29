@@ -25,3 +25,6 @@ Les cinq entrées ont été mises à jour dans [preuves.csv](../data/preuves.csv
 Aucune expérimentation matérielle, aucun achat, aucune fabrication, aucun essai en mer pendant cette phase. Le prochain travail utile est de qualifier P25/P29/P30 sur papier avec des comparateurs contemporains, puis de reprendre les benchmarks des issues ouvertes. Les tests logiciels restent autorisés. Le choix final d'une piste, ses seuils, les données primaires et la revue de sécurité restent à établir.
 
 Le niveau de preuve scientifique n'est pas une conséquence d'une CI verte. Le présent CR documente l'assainissement, pas une validation industrielle.
+
+## Addendum — décision du responsable du 29 novembre 2026
+Le chiffre de 30 publications cité dans ce rapport est un constat historique de l'audit, non un objectif validé ni un seuil de complétude. Toute mention d'un objectif numérique antérieur est caduque : la recherche de brevets et d'assemblages se poursuit sans limite de nombre, selon la pertinence des pistes et la qualité des preuves. La clôture de l'audit n'est pas la clôture du programme de recherche. Voir [méthodologie](METHODOLOGIE.md) et [backlog](PROCHAINES_ETAPES.md).
