@@ -1,57 +1,42 @@
 # RETRO-LAB | Recherche d'anciens brevets et inventions réévaluables
 
-**Programme de recherche démarré le 1er novembre 2026.** Objectif : identifier des inventions anciennes dont les contraintes techniques, économiques ou réglementaires ont changé, puis **tenter de réfuter** l'hypothèse qu'une réutilisation moderne présente un intérêt. Un brevet ancien n'est pas une démonstration de faisabilité.
+Programme de recherche ouvert le 1er novembre 2026. Identifier des inventions historiques dont les contraintes ont changé, puis chercher à réfuter leur intérêt moderne à service égal. Un brevet ancien ne prouve ni l'abandon, ni la faisabilité, ni la liberté d'exploitation.
 
-## Avancement vérifiable
-- **21 documents de brevet identifiés**, avec liens permanents, hypothèses et limites dans [le catalogue](data/candidats.csv). Niveau actuel : *tri documentaire*, pas validation industrielle.
-- Revues documentaires successives : [CR 01, 12 brevets](docs/CR_2026-11-01_REVUE_01.md), [CR 02, 8 brevets supplémentaires](docs/CR_2026-11-01_REVUE_02.md) et [CR 03, confrontation aux essais récents](docs/CR_2026-11-01_REVUE_03.md).
-- Troisième étude de comparaison : [osmose inverse entraînée par la houle](etudes/dessalement-vagues/ETUDE_03.md), avec [simulateur de pression et débit](etudes/dessalement_vagues/ro_pressure_budget.py), [tests](tests/test_ro_pressure_budget.py).
-- Deuxième étude de falsification : [eau atmosphérique et hydroélectricité](etudes/eau-atmospherique/ETUDE_02.md), avec [calculateur](etudes/eau_atmospherique/gravity_budget.py) et [tests](tests/test_gravity_budget.py).
-- Première expérience paramétrique : [rotor Flettner](etudes/flettner/ETUDE_01.md), [modèle Python](etudes/flettner/rotor_model.py), [résultats CSV](resultats/sensibilite_rotor.csv), [tests](tests/test_rotor_model.py).
-- Contrôles de qualité : [vérificateur de liens et d'identifiants](tools/check_repository.py), exécuté sur GitHub Actions.
-- [Méthode de recherche](docs/METHODOLOGIE.md), [références](docs/SOURCES.md), [plan de recherche](docs/PROCHAINES_ETAPES.md).
+## État actuel (2026-11-29)
 
-### Reproduire
+- **30 publications de brevet identifiées**, dont 9 hors du corpus initial, et **10 assemblages**. Ce ne sont pas 40 inventions indépendantes.
+- **40 fiches de qualification** : comparateur, métrique, critère d'arrêt et preuve suivante. Aucun candidat qualifié pour une fabrication.
+- Niveaux documentaires E1/E2 seulement ; les bilans existants sont illustratifs, pas des performances mesurées ou des preuves industrielles.
+- Aucun essai matériel ni prototype nouveau. Les expérimentations réelles sont différées jusqu'à la sélection d'une piste suffisamment intéressante et à l'accord du responsable du projet.
+
+| Ressource | Objet |
+|---|---|
+| [Catalogue](data/candidats.csv) et [notices vérifiées](data/verification_brevets.csv) | Documents historiques, identification et limites |
+| [Assemblages](data/combinaisons.csv) et [matrice](docs/MATRICE_ASSEMBLAGES.md) | Dix hypothèses de couplage, antériorités à qualifier |
+| [Qualification](data/qualification.csv) | Comparateurs, critères d'arrêt et preuves manquantes |
+| [Registre des preuves](data/preuves.csv) | Affirmations, sources, niveau de lecture et limites |
+| [Méthode](docs/METHODOLOGIE.md), [sources](docs/SOURCES.md) et [sources des assemblages](docs/SOURCES_ASSEMBLAGES.md) | Règles d'évaluation et bibliographie |
+| [CR06](docs/CR_2026-11-29_REVUE_06_ASSAINISSEMENT.md) et [CR07](docs/CR_2026-11-29_REVUE_07_CLOTURE_AUDIT.md) | Assainissement technique et documentaire |
+| [Backlog scientifique](docs/PROCHAINES_ETAPES.md) et [journal](docs/CHATGPT_PROJECT_HISTORY.md) | Travaux ouverts, décisions, continuité |
+
+Le registre des preuves et les corrections des CR06/07 prévalent sur les formulations historiques contradictoires. Les anciennes revues restent conservées : [CR01](docs/CR_2026-11-01_REVUE_01.md), [CR02](docs/CR_2026-11-01_REVUE_02.md), [CR03](docs/CR_2026-11-01_REVUE_03.md), [CR04](docs/CR_2026-11-01_REVUE_04_ASSEMBLAGES.md), [CR05](docs/CR_2026-11-01_REVUE_05_FRONTIERES.md).
+
+## Reproductibilité
+
+Python 3.10+ ; aucune dépendance externe. Depuis la racine :
+
 ```bash
-python3 -m unittest discover -s tests -v
-python3 etudes/eau_atmospherique/gravity_budget.py --head-m 200 --liters-per-day 10 --efficiency 0.6 --fan-w 1.0
-python3 etudes/dessalement_vagues/ro_pressure_budget.py --pressure-psi 800 --recovery 0.4 --pump-efficiency 0.85
-python3 tools/check_repository.py
-python3 etudes/flettner/rotor_model.py --out resultats/sensibilite_rotor.csv
-python3 etudes/flettner/rotor_model.py --lift 2.0 --drive-kw 30 --out resultats/sensibilite_prudente.csv
-```
-Python 3.10+ ; aucune dépendance externe.
-
-## Suivi de la recherche et prochaines expériences
-Les prochains dossiers possèdent des **issues GitHub** avec hypothèses et critères de validation :
-- [#1 — Dessalement par vagues : valider les essais 2024](https://github.com/goldaj/recherche_anciens-brevets/issues/1)
-- [#2 — Eau atmosphérique : bilan chaleur/eau/électricité](https://github.com/goldaj/recherche_anciens-brevets/issues/2)
-- [#3 — Rotor Flettner : polaires et météo réelles](https://github.com/goldaj/recherche_anciens-brevets/issues/3)
-- [#4 — Corpus à 30 brevets, diversification sectorielle](https://github.com/goldaj/recherche_anciens-brevets/issues/4)
-
-Cette liste est un plan de recherche versionné, **pas** une exécution automatique continue entre conversations. Voir aussi [le backlog](docs/PROCHAINES_ETAPES.md).
-
-## Nouvelle phase : combiner les brevets, puis chercher à réfuter
-- [CR 05 — Frontières et limites](docs/CR_2026-11-01_REVUE_05_FRONTIERES.md) et [protocole factoriel C01](docs/PROTOCOLE_C01_AWH_FACTORIEL.md), avec [outil de sensibilité](etudes/combinaisons/frontier.py) et [résultats CSV](resultats/frontieres_assemblages.csv).
-- [CR 04 — Assemblages de brevets](docs/CR_2026-11-01_REVUE_04_ASSEMBLAGES.md), [matrice de 10 architectures](docs/MATRICE_ASSEMBLAGES.md) et [données structurées](data/combinaisons.csv).
-- [Étude 04 : trois bilans physiques contradictoires](etudes/combinaisons/ETUDE_04_BILANS.md), [script reproductible](etudes/combinaisons/hybrid_budgets.py), [CSV des 15 résultats](resultats/assemblages_scenarios.csv).
-- [Registre des sources originales et essais récents](docs/SOURCES_ASSEMBLAGES.md). Une architecture composite déjà décrite ne constitue pas une nouvelle invention.
-
-### Exécution
-```bash
-python3 -m unittest discover -s tests -v
-python3 -m etudes.combinaisons.hybrid_budgets
-python3 -m etudes.combinaisons.frontier
-python3 tools/check_repository.py
+python -m unittest discover -s tests -v
+python tools/check_repository.py
+python tools/check_results.py
 ```
 
-## Discipline
-1. Lire brevet + revendications + famille + statut légal territorial ; ne jamais déduire la liberté d'exploitation d'un simple champ « expired ».
-2. Séparer **principe historique**, **variante modernisée**, **solution déjà dominante aujourd'hui**.
-3. Tracer hypothèses, calculs, limites et objections. Une métrique simulée ne prouve ni coût réel, ni sécurité, ni brevetabilité.
-4. Les inventions encore très utilisées (caloducs, tubes pulsés, transport pneumatique en niche) servent de **témoins** pour éviter la fausse promesse « oubliée ».
-5. Prioriser des domaines civils licites. Pas de prototype dangereux, ni d'expérience avec systèmes sous pression sans revue de sécurité.
+Les trois CSV versionnés sont régénérés dans un dossier temporaire puis comparés par valeur : [Flettner](resultats/sensibilite_rotor.csv), [bilans hybrides](resultats/assemblages_scenarios.csv), [frontières](resultats/frontieres_assemblages.csv). Aucun fichier versionné n'est écrasé par le contrôle. La [CI](.github/workflows/tests.yml) exécute également les interfaces CLI sous Python 3.10 et 3.12.
 
-**Origine du projet :** [fiche RETRO-LAB archivée à l'identique](archives/RETRO-LAB_FICHE_ORIGINALE_2026-10-31.md), auparavant dans `goldaj/projects-incubator/recherche-et-innovation/retro-lab.md`. La fiche décrivait 10 candidats et une étude reproductible ; la recherche commence ici.
+Études et modèles : [rotor Flettner](etudes/flettner/ETUDE_01.md), [eau atmosphérique et gravité](etudes/eau-atmospherique/ETUDE_02.md), [dessalement par vagues](etudes/dessalement-vagues/ETUDE_03.md), [assemblages](etudes/combinaisons/ETUDE_04_BILANS.md), [protocole C01](docs/PROTOCOLE_C01_AWH_FACTORIEL.md).
 
-**Statut des conclusions :** exploratoires, au 2026-11-01. Ce dépôt ne délivre pas de conseil juridique, d'autorisation d'exploitation ni de certification d'ingénierie.
+## Suite
+
+Priorité à l'analyse documentaire contradictoire hors énergie/eau (P25, P29, P30) et aux références/benchmarks réellement comparables. Les six chantiers sont suivis dans [les issues GitHub](https://github.com/goldaj/recherche-anciens-brevets/issues) : [P20](https://github.com/goldaj/recherche-anciens-brevets/issues/1), [P16](https://github.com/goldaj/recherche-anciens-brevets/issues/2), [P01](https://github.com/goldaj/recherche-anciens-brevets/issues/3), [corpus](https://github.com/goldaj/recherche-anciens-brevets/issues/4), [C01](https://github.com/goldaj/recherche-anciens-brevets/issues/5), [C08](https://github.com/goldaj/recherche-anciens-brevets/issues/6). Aucun travail autonome continu n'est implicite.
+
+La [fiche d'origine](archives/RETRO-LAB_FICHE_ORIGINALE_2026-10-31.md) est conservée à l'identique. Ce dépôt ne fournit ni conseil juridique, ni certification de sécurité, ni autorisation d'exploitation.

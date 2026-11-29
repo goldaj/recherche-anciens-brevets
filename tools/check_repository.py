@@ -131,6 +131,8 @@ def check_catalogue(root=ROOT):
             errors.append(f"{key}: année invalide")
         if row["preuve_documentaire"] not in {"E0", "E1", "E2", "E3", "E4", "E5"}:
             errors.append(f"{key}: niveau de preuve invalide")
+        elif row["preuve_documentaire"] in {"E3", "E4", "E5"}:
+            errors.append(f"{key}: E3+ exige un registre probant de données, protocoles et résultats, non encore implémenté")
         rank = row["rang_recherche"]
         if rank != "non_classe" and not (rank.isascii() and rank.isdigit() and 1 <= int(rank) <= 10):
             errors.append(f"{key}: rang historique invalide")

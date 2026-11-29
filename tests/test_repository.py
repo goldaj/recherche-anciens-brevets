@@ -48,6 +48,12 @@ class CatalogueIntegrity(unittest.TestCase):
         self.rewrite("verification_brevets", lambda rows: rows[0].update(date_publication="1900-01-01"))
         self.assertTrue(any("date de publication" in e for e in check_catalogue(self.root)))
 
+    def test_unjustified_high_evidence(self):
+        for level in ('E3', 'E4', 'E5'):
+            with self.subTest(level=level):
+                self.rewrite('candidats', lambda rows: rows[0].update(preuve_documentaire=level))
+                self.assertTrue(any('E3+ exige' in e for e in check_catalogue(self.root)))
+
     def test_unknown_evidence_target(self):
         self.rewrite("preuves", lambda rows: rows[0].update(cible="P999"))
         self.assertTrue(any("preuve mal référencée" in e for e in check_catalogue(self.root)))

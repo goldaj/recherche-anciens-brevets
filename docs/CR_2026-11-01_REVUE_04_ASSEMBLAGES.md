@@ -21,3 +21,5 @@
 
 ## Conclusion scientifique
 La recherche par assemblage **élimine plusieurs propositions superficielles** plutôt qu'elle ne produit une invention spectaculaire. Les pistes solides sont des **problèmes d'intégration et de protocole expérimental**. Les manières de réfuter chacune sont détaillées dans la matrice et l'étude.
+
+**Addendum du 29 novembre 2026 :** les revendications 15–16 de P17 documentent le PCM et les échangeurs, mais ne permettent pas de conclure que l'assemblage exact C01 avec caloduc était revendiqué. La nouveauté du couplage précis demeure non établie, dans les deux sens. Voir [CR07](CR_2026-11-29_REVUE_07_CLOTURE_AUDIT.md).

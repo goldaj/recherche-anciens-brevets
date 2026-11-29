@@ -1,4 +1,4 @@
-# Protocole de recherche v0.1 (préenregistré, 2026-11-01)
+# Protocole de recherche v0.2 (2026-11-29 ; v0.1 du 2026-11-01 conservée dans Git)
 
 ## Question
 **H0 :** malgré l'évolution des matériaux, capteurs, commande et marchés, l'invention historique ne surpasse pas la meilleure solution contemporaine sur un cas d'usage défini.
@@ -28,16 +28,23 @@ Les scores ne constituent pas des résultats scientifiques ; documenter les argu
 ## Échelle de preuves
 - E0 : piste, pas de document.
 - E1 : brevet/texte primaire identifié.
-- E2 : principe et contexte confirmés par plusieurs sources indépendantes.
+- E2 : document primaire identifié et contexte technique corroboré par au moins une source indépendante pertinente contrôlée au niveau résumé ou texte. Niveau documentaire, non preuve de performance ou d'identité du couplage.
 - E3 : comparaison calculée, paramètres et données d'entrée traçables (calcul exécuté ne suffit pas si les paramètres sont arbitraires).
 - E4 : benchmark indépendant/mesures représentatives, reproductibles.
 - E5 : répétition multi-conditions + analyse complète sécurité, économie et juridique.
-Aujourd'hui : catalogue surtout E1 ; Flettner E2 documentaire et exercice numérique *illustratif* qui ne le fait **pas** passer à E3.
+État au 29 novembre 2026 : 30 documents E1/E2, aucun E3–E5. Les simulations illustratives ne suffisent pas à E3. Le schéma actuel refuse une promotion E3+ tant que des registres de données, protocoles et résultats probants dédiés n'ont pas été ajoutés.
 
 ## Échantillonnage et biais
-Éviter biais de survivants (ne regarder que brevets devenus célèbres) et biais de succès (sélectionner le seul scénario qui marche). Après 12 cas amorcés, étendre à 30 brevets par strates de secteurs, décennies et statut de marché, dont témoins négatifs. Garder une liste de requêtes rejetées et pourquoi. Préenregistrer pour chaque candidat les seuils de décision avant collecte de données quantitatives.
+Éviter biais de survivants (ne regarder que brevets devenus célèbres) et biais de succès (sélectionner le seul scénario qui marche). Objectif de 30 documents atteint ; diversifier encore par strates de secteurs, décennies et statut de marché, dont témoins négatifs. Les classes CPC/IPC et familles restent à documenter : ne pas confondre documents et inventions indépendantes. Garder une liste de requêtes rejetées et pourquoi. Préenregistrer pour chaque candidat les seuils de décision avant collecte de données quantitatives.
 
 ## Liberté d'exploitation
 En France, le brevet dure en principe 20 ans au maximum sous réserve des règles applicables ; les droits sont territoriaux et des titres ultérieurs/complémentaires peuvent exister. Pour une application réelle : rechercher familles, titres d'amélioration, brevets proches, normes et marques ; consulter INPI/registre national, EPO, conseils compétents. **Ce laboratoire ne produit pas d'avis juridique.**
 
 Références de méthode : [INPI](https://www.inpi.fr/realiser-demarches/propriete-intellectuelle/brevet-apres-son-depot), [EPO validité et registres](https://www.epo.org/en/service-support/faq/searching-patents/about-patent-information/how-can-i-find-out-if-particular), [OMPI FAQ](https://www.wipo.int/en/web/patents/faq_patents).
+
+## Registres, décision et suspension des essais
+- [Notices](../data/verification_brevets.csv) : identité, date, consultation et limites.
+- [Preuves](../data/preuves.csv) : assertion précise, source, niveau de lecture, date, localisateur, limites. Un résumé vérifié ne vaut pas texte intégral ni preuve de chaque chiffre. Les affirmations historiques non couvertes restent à qualifier.
+- [Qualification](../data/qualification.csv) : comparateur à service égal, métriques, critère d'arrêt et preuve suivante ; motif de déclin non documenté = inconnu. Les rangs anciens sont historiques.
+- Revue contradictoire : hypothèse adverse, périmètre et unités communs, incertitude, coût total et risques. Documenter et archiver les résultats négatifs sans effacer l'historique.
+- Aucun essai matériel, prototype ou achat pour une expérience avant sélection d'une piste convaincante, plan d'essai, revue de sécurité et accord explicite. Les études sur données publiées, calculs et tests logiciels restent autorisés.

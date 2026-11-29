@@ -4,7 +4,7 @@
 
 | ID | Composants | Architecture étudiée | Diagnostic critique | Priorité |
 |---|---|---|---|---|
-| C01 | P17 + P11 + P04 | Eau atmosphérique + PCM + caloduc | PCM **déjà dans la rev.15** de P17 ; expérience 2025 confond l'effet du PCM avec celui du sorbant | Haute pour **expérience causale**, pas pour nouveauté |
+| C01 | P17 + P11 + P04 | Eau atmosphérique + PCM + caloduc | PCM et échangeurs décrits dans les rev.15–16 de P17 ; couplage exact avec caloduc non établi ; expérience 2025 confond l'effet du PCM avec celui du sorbant | Haute pour **expérience causale**, pas pour nouveauté |
 | C02 | P16 + P17 | Eau atmosphérique + micro-hydroélectricité en altitude | Idée hydro déjà dans P16. Débit probablement limitant dans petits dispositifs | Basse / témoin négatif |
 | C03 | P21 + P20 | Houle + accumulateur + osmose inverse + récupération de saumure | Architecture proche testée en 2023 ; récupération d'énergie étudiée en 2024 | Haute pour **commande adaptative** |
 | C04 | P12 + P11 + P04 | Stirling + PCM + transfert thermique passif | Stirling + PCM testé en 2026 | Moyenne, rechercher niches |

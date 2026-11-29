@@ -24,6 +24,6 @@
 - Une citation entre brevets ne démontre pas l'appartenance à une famille juridique ; une combinaison peut être connue et rester techniquement intéressante.
 - Aucune analyse complète de liberté d'exploitation, territoire par territoire. Aucune validation de sécurité industrielle.
 
-- [Revue scientifique sur les membranes SWRO, 2021](https://www.sciencedirect.com/science/article/pii/S0376738821002416) : pression typique 55–70 bar sur eau de mer, à ne pas confondre avec une limite universelle ; les publications techniques mélangent parfois pressions absolues et manométriques.
+- [Revue scientifique sur les membranes SWRO, 2021](https://www.sciencedirect.com/science/article/pii/S0376738821002416) : revue des membranes SWRO (Lim et al., DOI 10.1016/j.memsci.2021.119292). La plage de 55–70 bar citée historiquement reste à confirmer dans un texte ou une fiche technique ; ne pas la présenter comme extraite de ce résumé. Distinguer pressions absolues et manométriques.
 
 Pour le statut de contrôle de ces sources, lire [le registre des preuves](../data/preuves.csv) et [CR06](CR_2026-11-29_REVUE_06_ASSAINISSEMENT.md).

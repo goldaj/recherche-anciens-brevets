@@ -48,3 +48,9 @@ Continuer à partir du dernier CR, pas à partir de nouvelles inventions spectac
 ## 2026-11-01 — Sensibilité complémentaire après reprise (résumé non verbatim)
 - L'agent a calculé les frontières C02 (eau minimale nécessaire pour couvrir un ventilateur), C03 (volume tampon lorsque la pression minimale augmente), C08 (température de source minimale pour électricité positive sous hypothèses).
 - CR05, protocole expérimental C01, outil Python de balayage des seuils, tests et CSV de 19 sorties ajoutés. Ce sont des **calculs** sous hypothèses définies, non une validation économique ou technique d'un dispositif.
+
+## 2026-11-29 — Assainissement de RETRO-LAB (résumé non verbatim)
+Le responsable a accepté de corriger les anomalies techniques, la reproductibilité, la documentation et la qualification ; les expérimentations physiques sont différées jusqu'à l'identification d'idées suffisamment intéressantes.
+- Commit `00b4ecb` : harmonisation des modèles, entrées non finies, reproductibilité et CI. Commit `850d1c8` : 30 notices, 40 qualifications, registre de preuves, CR06. Les deux workflows GitHub Actions étaient réussis lors de la reprise.
+- Après interruption, les cinq sources R27–R31 ont été retrouvées au niveau notice/résumé, sans validation de leurs chiffres non accessibles. CR07 : correction des formulations C01 et SWRO, synchronisation des documents, règles de promotion des preuves et backlog.
+- Aucun essai physique, aucune conclusion de rentabilité ou de liberté d'exploitation. La qualification scientifique des candidats demeure ouverte.

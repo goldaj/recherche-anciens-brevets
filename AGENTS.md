@@ -1,8 +1,8 @@
 # AGENTS — protocole de collaboration / continuité
 
 ## Avant une modification
-1. Lire `README.md`, `docs/METHODOLOGIE.md`, `docs/CHATGPT_PROJECT_HISTORY.md`, le dernier CR et `docs/PROCHAINES_ETAPES.md`.
-2. Inspecter les [issues ouvertes](https://github.com/goldaj/recherche_anciens-brevets/issues), les autres branches et les contributions concurrentes avant toute fusion. Travailler sur les hypothèses et critères d'acceptation déjà définis.
+1. Lire `README.md`, `docs/METHODOLOGIE.md`, `docs/CHATGPT_PROJECT_HISTORY.md`, les registres `data/`, le dernier CR et `docs/PROCHAINES_ETAPES.md`.
+2. Inspecter les [issues ouvertes](https://github.com/goldaj/recherche-anciens-brevets/issues), les autres branches et les contributions concurrentes avant toute fusion. Travailler sur les hypothèses et critères d'acceptation déjà définis.
 3. Préserver les documents sources, hypothèses négatives et versions antérieures. Pas de suppression silencieuse des résultats contradictoires.
 
 ## Preuves et attribution
@@ -13,7 +13,7 @@
 - Ne pas proclamer de « brevet libre » sans analyse pays par pays et sans avis professionnel adapté.
 
 ## Modèle et tests
-- Faire tourner `python3 -m unittest discover -s tests -v` puis le script principal après modification.
+- Faire tourner `python3 -m unittest discover -s tests -v` puis `python tools/check_results.py` et `python tools/check_repository.py` après modification. La CI teste Python 3.10 et 3.12 ; vérifier le statut réel du commit.
 - Mettre les résultats dérivés dans `resultats/`. CSV reproductible, pas seulement captures d'écran.
 - Si aucune exécution réelle n'a eu lieu, l'écrire explicitement. Tests unitaires ≠ validation avec données de terrain.
 - Ne pas introduire de dépendances ou outils lourds avant justification.
@@ -29,3 +29,6 @@ Lire `docs/MATRICE_ASSEMBLAGES.md`, `docs/SOURCES_ASSEMBLAGES.md` et le CR04 ava
 
 ## Sensibilité et préenregistrement (CR05)
 Consulter `docs/CR_2026-11-01_REVUE_05_FRONTIERES.md` et `docs/PROTOCOLE_C01_AWH_FACTORIEL.md`. Une publication avec plusieurs facteurs modifiés simultanément **ne prouve pas l'effet causal d'un seul facteur**. Conserver les modèles élémentaires indépendants des données d'essai, qui restent à obtenir.
+
+## Décision 2026-11-29
+Le corpus contient 30 publications et 10 assemblages, sans candidat validé pour prototype. Consulter le CR06/07 et les registres avant les anciens rapports. Mettre à jour ces registres à chaque preuve ; distinguer notice, résumé, texte intégral et extraction de chiffres. Le schéma actuel n'autorise aucun E3+ sans ajout explicite d'une chaîne de preuve adaptée. Le responsable a différé tous les essais matériels jusqu'à sélection d'une piste convaincante ; pas de fabrication, de pilote ou d'achat expérimental. Poursuivre les recherches documentaires, données publiées et tests logiciels, non les expériences réelles.

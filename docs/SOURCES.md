@@ -28,7 +28,7 @@ Les notices Google Patents contiennent transcriptions OCR parfois imparfaites, c
 
 ## Littérature indépendante / historique
 - [NACA 1925, Rizzo, rotor Flettner (NTRS NASA)](https://ntrs.nasa.gov/citations/19930080992) : étude historique, pas une mesure moderne de rentabilité.
-- [NACA 1925, Betz, effet Magnus (NTRS NASA)](https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19930086918.pdf) : contexte physique historique, PDF à examiner avant utilisation chiffrée.
+- [NACA 1925, Betz, effet Magnus (NTRS NASA)](https://ntrs.nasa.gov/citations/19930086918) : contexte physique historique, PDF à examiner avant utilisation chiffrée.
 - [Carjova, Hilmola & Tapaninen (2025), viabilité des rotors marins](https://doi.org/10.3390/su17135909) : évaluation économique et profils de navigation.
 - [Jang, Chae & Roh (2026), commande adaptative de rotor](https://doi.org/10.3390/jmse14020210) : simulations sur navire côtier, ne pas généraliser ses pourcentages.
 - [Yu & Roh (2026), arbitrage moteur principal/générateurs](https://doi.org/10.1016/j.oceaneng.2026.127317) : sur données de voyages, simulation de 2,6 % à 3,6 % de réduction du carburant dans le scénario étudié, non mesure universelle.
@@ -65,3 +65,6 @@ Associer chaque chiffre à *valeur, unité, plage, publication, page/table, cont
 
 ## Extension et contrôle du 29 novembre 2026
 Les dates et notices des 30 documents sont dans [le registre de vérification](../data/verification_brevets.csv). Les affirmations et niveaux de lecture sont dans [le registre des preuves](../data/preuves.csv), et les nouveaux documents P22–P30 dans [le catalogue](../data/candidats.csv). Les références de l'ancien CR non couvertes ou non vérifiées dans le registre ne doivent pas être considérées comme contrôlées par la revue 06. Voir [CR06](CR_2026-11-29_REVUE_06_ASSAINISSEMENT.md).
+
+## Complément CR07 (29 novembre 2026)
+R27–R29 : identité et résumés des trois archives confirmés dans les notices NASA NTRS et University of Edinburgh. R30–R31 : identité et résumés éditeurs confirmés. Le registre ne certifie pas les chiffres des textes complets. Voir [CR07](CR_2026-11-29_REVUE_07_CLOTURE_AUDIT.md) et [preuves.csv](../data/preuves.csv).

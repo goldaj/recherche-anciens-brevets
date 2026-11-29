@@ -39,3 +39,5 @@ Ces seuils changent avec les **vrais** rendements des machines, les température
 - **C01 :** meilleur potentiel de produire une **réponse expérimentale rigoureuse** avec des moyens limités. *Effet du PCM sur le rendement encore indéterminé*.
 
 **Limites :** rendements, températures, pressions et puissances auxiliaires fictifs ; aucune propagation d'incertitude statistique sans données ; pas de sécurité, coût complet, liberté d'exploitation, homologation ou mesure physique. [Script](../etudes/combinaisons/frontier.py) | [CSV de 19 indicateurs](../resultats/frontieres_assemblages.csv) | [tests](../tests/test_frontier.py).
+
+**Addendum du 29 novembre 2026 :** le résumé de Lim et al. (2021) confirme le sujet de la revue SWRO, mais pas la plage de 55–70 bar qui lui était attribuée ci-dessus. Les balayages de pression restent des hypothèses de calcul, sans revendication de calibration. Voir [CR07](CR_2026-11-29_REVUE_07_CLOTURE_AUDIT.md).
