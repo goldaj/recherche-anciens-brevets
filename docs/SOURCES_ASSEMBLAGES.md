@@ -1,7 +1,7 @@
 # Registre des sources pour les assemblages — 2026-11-01
 
 ## Brevets : antériorité technique, pas preuve de performances
-- P17 [US4285702A (1981)](https://patents.google.com/patent/US4285702A/en) : **revendication 15** concernant stockage de froid incluant un changement de phase ; rev.16 échangeurs, 18–19 capteurs température/humidité, 20 capteur solaire. Une combinaison générale adsorbant + PCM + échange thermique + capteurs **n'est donc pas nouvelle**.
+- P17 [US4285702A (1981)](https://patents.google.com/patent/US4285702A/en) : **revendication 15** concernant stockage de froid incluant un changement de phase ; rev.16 échangeurs, 18–19 capteurs température/humidité, 20 capteur solaire. Ces éléments généraux ont des antécédents; le couplage exact avec un caloduc reste à vérifier.
 - P21 [FR2378958A1 (1978)](https://patents.google.com/patent/FR2378958A1/en) : flotteur et mouvements de pompes alimentant un **accumulateur hydraulique** ; la notice Google Patents affiche un statut juridique « Pending » ancien, **non fiable pour conclure sur les droits en vigueur**.
 - P20 [US4512886A (1985)](https://patents.google.com/patent/US4512886A/en) : dessalement par osmose inverse et pompage actionné par les vagues.
 - P16 [US4146372A (1979)](https://patents.google.com/patent/US4146372A/en) : récupération de l'énergie hydraulique de l'eau atmosphérique produite en altitude ; hypothèse de rendement non démontrée par le brevet.
@@ -25,3 +25,5 @@
 - Aucune analyse complète de liberté d'exploitation, territoire par territoire. Aucune validation de sécurité industrielle.
 
 - [Revue scientifique sur les membranes SWRO, 2021](https://www.sciencedirect.com/science/article/pii/S0376738821002416) : pression typique 55–70 bar sur eau de mer, à ne pas confondre avec une limite universelle ; les publications techniques mélangent parfois pressions absolues et manométriques.
+
+Pour le statut de contrôle de ces sources, lire [le registre des preuves](../data/preuves.csv) et [CR06](CR_2026-11-29_REVUE_06_ASSAINISSEMENT.md).
