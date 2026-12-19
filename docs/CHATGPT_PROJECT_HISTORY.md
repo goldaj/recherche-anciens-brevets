@@ -63,3 +63,6 @@ Le propriétaire demande de poursuivre RETRO-LAB et de communiquer les avancées
 
 ## 2026-12-19 — Diversification (résumé non verbatim)
 Le propriétaire autorise la poursuite et la diversification. CR09 documente trois axes et leurs contre-preuves ; aucune promotion canonique ni expérience physique. Sources consultées au niveau extraits.
+
+## 2026-12-19 — Priorité domestique (résumé non verbatim)
+Le propriétaire demande de privilégier les pistes faciles à tester chez lui et à budget raisonnable, sans exclure le reste. CR10 documente deux axes et budgets indicatifs ; aucun essai ni achat.
