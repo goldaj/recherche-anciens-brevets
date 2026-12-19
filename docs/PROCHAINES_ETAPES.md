@@ -46,3 +46,6 @@ Aucun résultat illustratif ne démontre avantage industriel, rentabilité, libe
 
 ## CR09 — diversification
 - [ ] Qualifier les axes du [CR09](CR_2026-12-19_REVUE_09_DIVERSIFICATION.md) : stockage latent (P11), pivots flexibles (P24), froid évaporatif ; vérifier familles et données indépendantes. Aucun quota.
+
+## CR10 — priorité domestique
+- [ ] Qualifier [CR10](CR_2026-12-19_REVUE_10_FAISABILITE_DOMESTIQUE.md) : irrigation passive et amortissement liquide. Prioriser les essais domestiques sûrs et économiques sans exclure les autres pistes. Aucun achat ni essai physique avant accord.
