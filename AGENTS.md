@@ -39,3 +39,8 @@ La recherche est ouverte, itérative et sans plafond numérique : aucun nombre d
 - Enrichir les registres au fil de l'eau, dédupliquer et justifier chaque entrée ; conserver les hypothèses réfutées et les recherches négatives.
 - Les limites de temps ou de ressources d'une session sont des points de reprise documentés, pas une clôture scientifique. Aucun processus permanent en arrière-plan n'est implicite.
 - La règle de report des essais physiques reste en vigueur. Cette décision annule tout ancien objectif numérique de taille du corpus.
+
+
+## Socle commun des agents
+
+Lorsque le référentiel privé du propriétaire est accessible via un accès autorisé ou une installation locale, charger ses instructions et les skills pertinents à une révision approuvée. Les règles locales, autorisations, branches et validations restent prioritaires. Signaler les accès manquants et ne pas publier de contenu privé. Cette intégration ne constitue pas une autorisation de déploiement, d'opération financière ou d'expérimentation.
