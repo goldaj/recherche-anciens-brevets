@@ -44,3 +44,8 @@ La recherche est ouverte, itérative et sans plafond numérique : aucun nombre d
 ## Socle commun des agents
 
 Lorsque le référentiel privé du propriétaire est accessible via un accès autorisé ou une installation locale, charger ses instructions et les skills pertinents à une révision approuvée. Les règles locales, autorisations, branches et validations restent prioritaires. Signaler les accès manquants et ne pas publier de contenu privé. Cette intégration ne constitue pas une autorisation de déploiement, d'opération financière ou d'expérimentation.
+
+
+## GOLD-R&D — cadre scientifique commun
+
+Appliquer le référentiel scientifique privé du propriétaire via accès autorisé, en complément de docs/METHODOLOGIE.md et des registres existants. Skills prioritaires : literature-review, research-protocol, scientific-validation, statistical-analysis, benchmarking, data-provenance-audit et independent-replication. Préserver les niveaux locaux E1/E2 et la chaîne de preuve exigée pour E3+ ; aucune équivalence automatique avec les niveaux N/R du référentiel commun. Comparer à service égal, documenter antériorités, unités, incertitudes, critères de falsification et résultats négatifs. Le volume du corpus ne constitue ni quota ni critère d'arrêt du programme. Préserver le report des essais physiques, achats et fabrications ; cette intégration n'autorise aucune nouvelle recherche ou expérience. Ne pas publier de contenu privé du référentiel.
