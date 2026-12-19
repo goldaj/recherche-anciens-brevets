@@ -55,3 +55,6 @@ Aucun résultat illustratif ne démontre avantage industriel, rentabilité, libe
 
 ## CR11 — radiatif et acoustique
 - [ ] Qualifier les pistes du [CR11](CR_2026-12-19_REVUE_11_RADIATIF_ACOUSTIQUE.md), vérifier les données indépendantes et les antériorités ; prioriser les essais sûrs sous 200 € sans achat implicite.
+
+## CR12 — filtration et fixation
+- [ ] Qualifier les deux axes et reprendre la recherche de diode thermique selon le [CR12](CR_2026-12-19_REVUE_12_FILTRATION_ADHERENCE.md).
