@@ -43,3 +43,6 @@ Aucun résultat illustratif ne démontre avantage industriel, rentabilité, libe
 
 ## Reprise du 19 décembre — CR08
 - [ ] Qualifier les trois pistes froid entraîné par chaleur du [CR08](CR_2026-12-19_REVUE_08_FROID_PASSIF.md), vérifier familles et comparateurs avant entrée canonique. Poursuivre les autres secteurs et P25/P29/P30 ; aucune priorité exclusive.
+
+## CR09 — diversification
+- [ ] Qualifier les axes du [CR09](CR_2026-12-19_REVUE_09_DIVERSIFICATION.md) : stockage latent (P11), pivots flexibles (P24), froid évaporatif ; vérifier familles et données indépendantes. Aucun quota.
