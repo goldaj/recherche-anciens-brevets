@@ -21,3 +21,10 @@ Le propriétaire apprécie les rapprochements entre idées et demande leur reche
 
 ## CR15
 Synthétiseur optique, robot marcheur à actionneur unique, animation par moiré. Assemblages : synthèse optique + mémoire mécanique ; marcheur + auxétique ; moiré + multivue pour Jade ; marcheur + transmission à onde de déformation. Hypothèses à qualifier, aucune validation.
+
+## Préférences du propriétaire — fin de session du 19 décembre 2026
+- D15-A : synthétiseur musical optique, favori à conserver ; potentiel de contenu vidéo court et d'outil créatif pour influenceurs, hypothèse commerciale non validée.
+- D15-B : robot marcheur à moteur unique, intérêt ludique et familial, à conserver.
+- D15-C + D14-A : effet de moiré et affichage multivue pour une représentation animée de Jade, enthousiasme particulièrement marqué ; à approfondir ultérieurement, sans présumer une holographie réelle.
+- Toutes les autres pistes restent intéressantes pour le propriétaire ; les assemblages interdisciplinaires sont particulièrement appréciés. Conserver les opinions comme préférences, distinctes des preuves scientifiques.
+Session terminée à la demande du propriétaire ; reprise ultérieure, aucun travail en arrière-plan implicite.
