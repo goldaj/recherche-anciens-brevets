@@ -89,3 +89,6 @@ Le propriétaire souhaite conserver l'affichage tridimensionnel pour une représ
 
 ## 2026-12-19 — CR15 (résumé non verbatim)
 Poursuite demandée par le propriétaire : musique optique, locomotion mécanique, moiré et quatre rapprochements avec le corpus. Aucun achat ni essai.
+
+## 2026-12-19 — Fin de session (résumé non verbatim)
+Le propriétaire retient le synthétiseur optique pour son potentiel de contenu vidéo et d'outil créatif, le marcheur monomoteur pour son intérêt ludique familial, et particulièrement l'association moiré/multivue pour Jade. Il apprécie toutes les pistes et les assemblages et demande de continuer à documenter ses opinions. Fin de session pour aujourd'hui ; reprise ultérieure. Les détails familiaux personnels ne sont pas publiés dans ce dépôt public.
