@@ -74,3 +74,6 @@ Interprétation opérationnelle : 200 € inclus dans la première tranche, 1 00
 
 ## 2026-12-19 — Poursuite (résumé non verbatim)
 Le propriétaire demande de continuer. CR11 : trois pistes documentaires, bilan énergétique illustratif, aucun essai ni achat. Sources consultées au niveau notices/extraits.
+
+## 2026-12-19 — Nouvelles explorations (résumé non verbatim)
+Le propriétaire demande des explorations nouvelles. CR12 : filtration intermittente, fixation réversible, recherche de diode thermique non concluante. Aucun achat ni essai.
