@@ -83,3 +83,6 @@ Le propriétaire demande de sortir des domaines eau, thermique et écologie. CR1
 
 ## 2026-12-19 — Préférence et registre (résumé non verbatim)
 Le propriétaire apprécie la mémoire informatique mécanique, demande de la garder de côté et de documenter toutes les idées présentées dans la conversation. Registre créé et CR14 publié ; aucune expérience.
+
+## 2026-12-19 — Favoris et rapprochements (résumé non verbatim)
+Le propriétaire souhaite conserver l'affichage tridimensionnel pour une représentation holographique du modèle 3D de Jade, apprécie aussi le relief programmable et demande aux futurs agents de proposer des assemblages entre idées déjà étudiées dès que pertinent. Consignes et registre actualisés ; aucune modification de Jade ni expérimentation.
