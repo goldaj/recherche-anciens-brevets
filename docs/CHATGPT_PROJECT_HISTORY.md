@@ -60,3 +60,6 @@ Le responsable précise que le projet ne se limitera à aucun nombre de brevets.
 
 ## 2026-12-19 — Reprise RETRO-LAB (résumé non verbatim)
 Le propriétaire demande de poursuivre RETRO-LAB et de communiquer les avancées. Relecture des registres et recherche documentaire sur trois pistes de froid entraîné par chaleur, consignées dans [CR08](CR_2026-12-19_REVUE_08_FROID_PASSIF.md). Aucune expérience physique, promotion de preuve ou validation indépendante. Les pistes restent provisoires.
+
+## 2026-12-19 — Diversification (résumé non verbatim)
+Le propriétaire autorise la poursuite et la diversification. CR09 documente trois axes et leurs contre-preuves ; aucune promotion canonique ni expérience physique. Sources consultées au niveau extraits.
