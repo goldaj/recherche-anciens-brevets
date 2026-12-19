@@ -66,3 +66,8 @@ Le propriétaire autorise la poursuite et la diversification. CR09 documente tro
 
 ## 2026-12-19 — Priorité domestique (résumé non verbatim)
 Le propriétaire demande de privilégier les pistes faciles à tester chez lui et à budget raisonnable, sans exclure le reste. CR10 documente deux axes et budgets indicatifs ; aucun essai ni achat.
+
+## 2026-12-19 — Budget expérimental (verbatim)
+> on va dire que 0€ à 200€ c'est facile à faire chez moi. 200€ à 1000€ il faut que je sois convaincu. Et au-delà il faut qu'on arrive à déterminer une preuve théorique de fonctionnement avant même l'achat.
+
+Interprétation opérationnelle : 200 € inclus dans la première tranche, 1 000 € inclus dans la deuxième ; aucun achat ni essai implicitement autorisé.
