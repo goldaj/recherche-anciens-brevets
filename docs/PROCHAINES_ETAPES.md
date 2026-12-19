@@ -61,3 +61,6 @@ Aucun résultat illustratif ne démontre avantage industriel, rentabilité, libe
 
 ## CR13 — mécatronique
 - [ ] Qualifier [CR13](CR_2026-12-19_REVUE_13_MECATRONIQUE.md) : affichage mécanique, mémoire/logique élastique, transmission. Prioriser temporairement les domaines hors eau, thermique et écologie.
+
+## CR14
+- [ ] Qualifier [CR14](CR_2026-12-19_REVUE_14_OPTIQUE_TACTILE_AUXETIQUE.md). Conserver la mémoire mécanique en favorite et tenir le [registre des idées](REGISTRE_IDEES_CONVERSATION.md).
