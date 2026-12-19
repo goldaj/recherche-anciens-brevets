@@ -18,3 +18,6 @@ Autres idées évoquées sans qualification : isolation acoustique, récupérati
 - D13-B + D14-B : mémoire mécanique bistable et relief programmable, combinaison à approfondir ultérieurement.
 - D14-C : matériaux auxétiques, piste conservée ; intérêt individuel non explicitement confirmé.
 Le propriétaire apprécie les rapprochements entre idées et demande leur recherche systématique lorsqu'ils sont pertinents. Aucun développement Jade ni prototype autorisé par cette note.
+
+## CR15
+Synthétiseur optique, robot marcheur à actionneur unique, animation par moiré. Assemblages : synthèse optique + mémoire mécanique ; marcheur + auxétique ; moiré + multivue pour Jade ; marcheur + transmission à onde de déformation. Hypothèses à qualifier, aucune validation.
