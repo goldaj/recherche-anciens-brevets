@@ -69,3 +69,6 @@ Aucun résultat illustratif ne démontre avantage industriel, rentabilité, libe
 - [ ] Étudier ultérieurement affichage multivue/holographie pour le modèle 3D de Jade, sans modifier Jade.
 - [ ] Conserver le relief programmable et son association avec la mémoire mécanique bistable.
 - [ ] À chaque cycle, rechercher des assemblages pertinents avec le corpus existant et documenter antériorités, interfaces, hypothèses, coûts et limites.
+
+## CR15
+- [ ] Qualifier les pistes et quatre assemblages du [CR15](CR_2026-12-19_REVUE_15_MUSIQUE_ROBOTIQUE_OPTique.md). Vérifier antériorités et comparateurs avant essais.
