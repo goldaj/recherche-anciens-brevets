@@ -52,3 +52,6 @@ Appliquer le référentiel scientifique privé du propriétaire via accès autor
 
 ## Décision propriétaire du 19 décembre 2026 — budgets expérimentaux
 Prioriser les pistes testables à domicile de 0 à 200 € inclus ; au-delà de 200 € et jusqu'à 1 000 € inclus, présenter un dossier convaincant au propriétaire avant achat ; au-delà de 1 000 €, exiger en plus une démonstration théorique de fonctionnement documentée avant tout achat. Budgets totaux estimés, instruments et consommables compris. Ces seuils ne sont ni des quotas ni une autorisation de dépense ou d'essai ; la revue de sûreté et l'accord explicite restent requis. Ne pas exclure les pistes coûteuses. Cette décision remplace les catégories budgétaires indicatives du CR10.
+
+## Registre des idées
+Maintenir docs/REGISTRE_IDEES_CONVERSATION.md pour les idées présentées au propriétaire, y compris pistes non qualifiées et préférences. Mémoire informatique mécanique favorite à conserver ; aucun essai implicite.
