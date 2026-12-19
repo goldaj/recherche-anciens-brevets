@@ -86,3 +86,6 @@ Le propriétaire apprécie la mémoire informatique mécanique, demande de la ga
 
 ## 2026-12-19 — Favoris et rapprochements (résumé non verbatim)
 Le propriétaire souhaite conserver l'affichage tridimensionnel pour une représentation holographique du modèle 3D de Jade, apprécie aussi le relief programmable et demande aux futurs agents de proposer des assemblages entre idées déjà étudiées dès que pertinent. Consignes et registre actualisés ; aucune modification de Jade ni expérimentation.
+
+## 2026-12-19 — CR15 (résumé non verbatim)
+Poursuite demandée par le propriétaire : musique optique, locomotion mécanique, moiré et quatre rapprochements avec le corpus. Aucun achat ni essai.
