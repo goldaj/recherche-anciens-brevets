@@ -57,3 +57,6 @@ Le responsable a accepté de corriger les anomalies techniques, la reproductibil
 
 ## 2026-11-29 — Décision prioritaire du responsable : recherche sans limite de nombre
 Le responsable précise que le projet ne se limitera à aucun nombre de brevets. La recherche doit se poursuivre dans le futur jusqu'à trouver des éléments intéressants, sans quota ni plafond, puis continuer à découvrir et qualifier de nouvelles pistes. Le chiffre de 30 publications correspond seulement à l'état historique du corpus lors de l'audit, et non à un objectif de recherche validé par le responsable. Cette décision prévaut sur les anciens objectifs numériques présents dans les CR, le backlog et les tickets. Les expérimentations physiques restent reportées jusqu'à la sélection de pistes suffisamment intéressantes et à l'accord du responsable. Résumé non verbatim.
+
+## 2026-12-19 — Reprise RETRO-LAB (résumé non verbatim)
+Le propriétaire demande de poursuivre RETRO-LAB et de communiquer les avancées. Relecture des registres et recherche documentaire sur trois pistes de froid entraîné par chaleur, consignées dans [CR08](CR_2026-12-19_REVUE_08_FROID_PASSIF.md). Aucune expérience physique, promotion de preuve ou validation indépendante. Les pistes restent provisoires.
