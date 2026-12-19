@@ -64,3 +64,8 @@ Aucun résultat illustratif ne démontre avantage industriel, rentabilité, libe
 
 ## CR14
 - [ ] Qualifier [CR14](CR_2026-12-19_REVUE_14_OPTIQUE_TACTILE_AUXETIQUE.md). Conserver la mémoire mécanique en favorite et tenir le [registre des idées](REGISTRE_IDEES_CONVERSATION.md).
+
+## Rapprochements et favoris
+- [ ] Étudier ultérieurement affichage multivue/holographie pour le modèle 3D de Jade, sans modifier Jade.
+- [ ] Conserver le relief programmable et son association avec la mémoire mécanique bistable.
+- [ ] À chaque cycle, rechercher des assemblages pertinents avec le corpus existant et documenter antériorités, interfaces, hypothèses, coûts et limites.
