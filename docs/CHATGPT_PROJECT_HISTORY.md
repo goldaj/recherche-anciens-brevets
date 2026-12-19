@@ -80,3 +80,6 @@ Le propriétaire demande des explorations nouvelles. CR12 : filtration intermitt
 
 ## 2026-12-19 — Diversification mécatronique (résumé non verbatim)
 Le propriétaire demande de sortir des domaines eau, thermique et écologie. CR13 documente trois axes provisoires, aucun achat ni essai.
+
+## 2026-12-19 — Préférence et registre (résumé non verbatim)
+Le propriétaire apprécie la mémoire informatique mécanique, demande de la garder de côté et de documenter toutes les idées présentées dans la conversation. Registre créé et CR14 publié ; aucune expérience.
