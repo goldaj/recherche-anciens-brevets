@@ -49,3 +49,6 @@ Aucun résultat illustratif ne démontre avantage industriel, rentabilité, libe
 
 ## CR10 — priorité domestique
 - [ ] Qualifier [CR10](CR_2026-12-19_REVUE_10_FAISABILITE_DOMESTIQUE.md) : irrigation passive et amortissement liquide. Prioriser les essais domestiques sûrs et économiques sans exclure les autres pistes. Aucun achat ni essai physique avant accord.
+
+## Seuils budgétaires validés le 19 décembre
+0–200 € : priorité domestique ; >200–1 000 € : dossier convaincant et accord ; >1 000 € : démonstration théorique documentée préalable, puis accord. Préserver la recherche ouverte et les exigences de sûreté. Remplace les seuils indicatifs du CR10.
