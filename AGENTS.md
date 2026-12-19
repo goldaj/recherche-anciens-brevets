@@ -55,3 +55,6 @@ Prioriser les pistes testables à domicile de 0 à 200 € inclus ; au-delà de 
 
 ## Registre des idées
 Maintenir docs/REGISTRE_IDEES_CONVERSATION.md pour les idées présentées au propriétaire, y compris pistes non qualifiées et préférences. Mémoire informatique mécanique favorite à conserver ; aucun essai implicite.
+
+## Décision propriétaire — rapprochements interdisciplinaires (19 décembre 2026)
+À chaque cycle de recherche, examiner les rapprochements pertinents entre nouvelles pistes et idées déjà recensées, y compris les assemblages entre domaines et applications à d'autres projets. Proposer et documenter les combinaisons dès que possible : références des composants, fonction de chaque élément, interfaces, hypothèse falsifiable, comparateur, budget, risques, antériorités et prochaine preuve. Ne pas forcer de combinaison artificielle ; consigner les incompatibilités et résultats négatifs. Ne jamais présenter une combinaison comme nouvelle ou validée sans preuve. Aucun lancement, achat ou modification d'un autre projet implicite.
