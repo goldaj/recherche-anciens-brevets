@@ -77,3 +77,6 @@ Le propriétaire demande de continuer. CR11 : trois pistes documentaires, bilan 
 
 ## 2026-12-19 — Nouvelles explorations (résumé non verbatim)
 Le propriétaire demande des explorations nouvelles. CR12 : filtration intermittente, fixation réversible, recherche de diode thermique non concluante. Aucun achat ni essai.
+
+## 2026-12-19 — Diversification mécatronique (résumé non verbatim)
+Le propriétaire demande de sortir des domaines eau, thermique et écologie. CR13 documente trois axes provisoires, aucun achat ni essai.
