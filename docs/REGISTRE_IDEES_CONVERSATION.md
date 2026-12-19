@@ -10,3 +10,11 @@ Synthèse non verbatim de la conversation, distincte du catalogue scientifique. 
 | 13 | Affichage flip-dot, mémoire mécanique et portes logiques élastiques (favorite), transmission à onde de déformation |
 | 14 | Photographie intégrale, relief tactile reconfigurable, matériaux auxétiques |
 Autres idées évoquées sans qualification : isolation acoustique, récupération thermique et mécanique, stockage énergétique, tribologie, surfaces autonettoyantes, pompes sans moteur, mécanismes bistables et de déploiement, jeux et jouets, interfaces haptiques, optique et illusions, stockage physique d'information, instruments de précision, fabrication additive, électronique atypique, affichage 3D, traitement des matériaux et automatisation mécanique. Combinaisons proposées : radiatif + rosée ; mémoire + logique élastique ; mémoire + relief tactile (hypothèse nouvelle). Priorité temporaire hors eau, thermique et écologie. Ce registre ne constitue pas une preuve de nouveauté ni une liste exhaustive des conversations antérieures non accessibles.
+
+## Favoris et rapprochements retenus le 19 décembre
+- D13-B : mémoire informatique mécanique, favorite déjà retenue.
+- D14-A : affichage 3D sans lunettes / photographie intégrale, à conserver pour une représentation du modèle 3D de Jade de type hologramme. Distinguer affichage multivue, holographie véritable et illusion optique ; aucune architecture choisie.
+- D14-B : écran physique à relief programmable, intérêt explicite du propriétaire.
+- D13-B + D14-B : mémoire mécanique bistable et relief programmable, combinaison à approfondir ultérieurement.
+- D14-C : matériaux auxétiques, piste conservée ; intérêt individuel non explicitement confirmé.
+Le propriétaire apprécie les rapprochements entre idées et demande leur recherche systématique lorsqu'ils sont pertinents. Aucun développement Jade ni prototype autorisé par cette note.
