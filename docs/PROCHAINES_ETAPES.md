@@ -52,3 +52,6 @@ Aucun résultat illustratif ne démontre avantage industriel, rentabilité, libe
 
 ## Seuils budgétaires validés le 19 décembre
 0–200 € : priorité domestique ; >200–1 000 € : dossier convaincant et accord ; >1 000 € : démonstration théorique documentée préalable, puis accord. Préserver la recherche ouverte et les exigences de sûreté. Remplace les seuils indicatifs du CR10.
+
+## CR11 — radiatif et acoustique
+- [ ] Qualifier les pistes du [CR11](CR_2026-12-19_REVUE_11_RADIATIF_ACOUSTIQUE.md), vérifier les données indépendantes et les antériorités ; prioriser les essais sûrs sous 200 € sans achat implicite.
