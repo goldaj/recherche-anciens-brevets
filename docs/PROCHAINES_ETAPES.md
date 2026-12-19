@@ -58,3 +58,6 @@ Aucun résultat illustratif ne démontre avantage industriel, rentabilité, libe
 
 ## CR12 — filtration et fixation
 - [ ] Qualifier les deux axes et reprendre la recherche de diode thermique selon le [CR12](CR_2026-12-19_REVUE_12_FILTRATION_ADHERENCE.md).
+
+## CR13 — mécatronique
+- [ ] Qualifier [CR13](CR_2026-12-19_REVUE_13_MECATRONIQUE.md) : affichage mécanique, mémoire/logique élastique, transmission. Prioriser temporairement les domaines hors eau, thermique et écologie.
