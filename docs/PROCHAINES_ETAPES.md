@@ -40,3 +40,6 @@ Ce chantier reste ouvert : les effectifs du catalogue sont des constats datés e
 
 ## Barrière de décision
 Aucun résultat illustratif ne démontre avantage industriel, rentabilité, liberté d'exploitation ou sécurité. Aucun passage E3+ sans données/paramètres, protocole et résultats traçables. Un résultat négatif est un livrable recevable.
+
+## Reprise du 19 décembre — CR08
+- [ ] Qualifier les trois pistes froid entraîné par chaleur du [CR08](CR_2026-12-19_REVUE_08_FROID_PASSIF.md), vérifier familles et comparateurs avant entrée canonique. Poursuivre les autres secteurs et P25/P29/P30 ; aucune priorité exclusive.
