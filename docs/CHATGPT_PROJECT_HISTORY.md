@@ -92,3 +92,10 @@ Poursuite demandée par le propriétaire : musique optique, locomotion mécaniqu
 
 ## 2026-12-19 — Fin de session (résumé non verbatim)
 Le propriétaire retient le synthétiseur optique pour son potentiel de contenu vidéo et d'outil créatif, le marcheur monomoteur pour son intérêt ludique familial, et particulièrement l'association moiré/multivue pour Jade. Il apprécie toutes les pistes et les assemblages et demande de continuer à documenter ses opinions. Fin de session pour aujourd'hui ; reprise ultérieure. Les détails familiaux personnels ne sont pas publiés dans ce dépôt public.
+
+## 2026-12-26 — Comparer les trois CSV de référence et les tolérances
+
+Date de séance, heures individuelles non disponibles. Résumés limités à ce dépôt, hors échanges privés, identifiants et sorties brutes.
+
+- **Utilisateur** (résumé) — Vérifier l’existant, avancer dépôt par dépôt, tester la parité et documenter la reprise. Étendre ensuite la passe et fusionner les intégrations contrôlées.
+- **Assistant** (résumé) — 52 tests historiques, liens et registres cohérents. Les deux comparateurs acceptent les trois CSV reproduits et concordent sur dix cas synthétiques aux limites. [Protocole, limites et retour arrière](../PROJECT_TOOLKIT.md).

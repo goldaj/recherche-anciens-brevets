@@ -60,3 +60,7 @@ Maintenir docs/REGISTRE_IDEES_CONVERSATION.md pour les idées présentées au pr
 À chaque cycle de recherche, examiner les rapprochements pertinents entre nouvelles pistes et idées déjà recensées, y compris les assemblages entre domaines et applications à d'autres projets. Proposer et documenter les combinaisons dès que possible : références des composants, fonction de chaque élément, interfaces, hypothèse falsifiable, comparateur, budget, risques, antériorités et prochaine preuve. Ne pas forcer de combinaison artificielle ; consigner les incompatibilités et résultats négatifs. Ne jamais présenter une combinaison comme nouvelle ou validée sans preuve. Aucun lancement, achat ou modification d'un autre projet implicite.
 
 Lors des échanges, consigner aussi les préférences et appréciations du propriétaire dans le registre des idées, distinctement des preuves et sans publier de détails personnels inutiles. Une préférence ne vaut ni validation scientifique ni autorisation de prototypage.
+
+## Contrôle facultatif · Comparer les trois CSV de référence et les tolérances
+
+Lire [le journal](docs/CHATGPT_PROJECT_HISTORY.md) et [le guide de reproduction](PROJECT_TOOLKIT.md). Conserver le témoin local autonome et vérifier la parité avant de modifier la révision du toolkit.
